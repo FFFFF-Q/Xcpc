@@ -2,29 +2,29 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "GCC: 编译活动文件",
+            "label": "C++: 编译",
             "type": "cppbuild",
-            "command": "C:\\Users\\Ldesu\\Downloads\\mingw64\\mingw64\\bin\\g++.exe",
+            "command": "/usr/bin/clang++",
             "args": [
-                "-fdiagnostics-color=always",
-                "-g",
-                "-std=c++23",
-                "-static",
+                "-fcolor-diagnostics", "-fansi-escape-codes",
+                "-g", "-std=c++20", "-Wall",
+                "-isystem", "/Users/chan/.local/include",
                 "${file}",
-                "-o",
-                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+                "-o", "${fileDirname}/${fileBasenameNoExtension}"
             ],
-            "options": {
-                "cwd": "${fileDirname}"
-            },
-            "problemMatcher": [
-                "$gcc"
-            ],
-            "group": {
-                "kind": "build",
-                "isDefault": true
-            },
-            "detail": "MinGW g++（-static 必须有，否则被 conda 的旧 DLL 搞崩；-g 供 gdb 调试）"
+            "options": { "cwd": "${fileDirname}" },
+            "problemMatcher": ["$gcc"],
+            "group": { "kind": "build", "isDefault": true },
+            "detail": "macOS clang++ (C++20)"
+        },
+        {
+            "label": "C++: 运行",
+            "type": "shell",
+            "command": "${fileDirname}/${fileBasenameNoExtension}",
+            "dependsOn": "C++: 编译",
+            "problemMatcher": [],
+            "group": { "kind": "test", "isDefault": true },
+            "presentation": { "reveal": "always", "panel": "dedicated" }
         }
     ]
 }

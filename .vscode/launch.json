@@ -5,22 +5,14 @@
             "name": "GCC: 调试活动文件",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+            "program": "${fileDirname}/${fileBasenameNoExtension}",
             "args": [],
             "stopAtEntry": false,
             "cwd": "${fileDirname}",
             "environment": [],
             "externalConsole": false,
-            "MIMode": "gdb",
-            "miDebuggerPath": "C:\\Users\\Ldesu\\Downloads\\mingw64\\mingw64\\bin\\gdb.exe",
-            "setupCommands": [
-                {
-                    "description": "启用美化输出",
-                    "text": "-enable-pretty-printing",
-                    "ignoreFailures": true
-                }
-            ],
-            "preLaunchTask": "GCC: 编译活动文件"
+            "MIMode": "lldb",
+            "preLaunchTask": "C++: 编译"
         }
     ]
 }
