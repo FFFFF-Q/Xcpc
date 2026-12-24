@@ -1,0 +1,25 @@
+# --- 操作系统生成的杂项文件 ---
+.DS_Store
+Thumbs.db
+
+# --- 编译产物和可执行文件 (C/C++) ---
+*.exe
+*.out
+*.o
+*.obj
+*.dSYM/
+
+# --- 构建和依赖目录 ---
+build/
+bin/
+obj/
+cmake-build-*/
+
+# --- IDE 和编辑器配置 ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- 日志和临时文件 ---
+*.log
