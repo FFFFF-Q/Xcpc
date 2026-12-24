@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "xcpc",
+			"path": "../xcpc"
+		},
+		{
+			"name": "arithmetic",
+			"path": "."
+		},
+		{
+			"name": "learing_python",
+			"path": "../learing_python"
+		},
+		{
+			"name": "Rust",
+			"path": "../Rust"
+		}
+	],
+	"settings": {}
+}
