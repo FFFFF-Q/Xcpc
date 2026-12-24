@@ -21,5 +21,12 @@ cmake-build-*/
 *.swp
 *~
 
+# --- Visual Studio 本地缓存/数据库 (体积大且每次打开都会变) ---
+.vs/
+CppProperties.json
+
+# --- CPH (Competitive Programming Helper) 本地测试用例缓存 ---
+.cph/
+
 # --- 日志和临时文件 ---
 *.log
